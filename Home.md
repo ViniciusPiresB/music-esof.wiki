@@ -7,4 +7,5 @@ O sistema foi pensado para ser um local para armazenar músicas que o usuário q
 * Ver músicas criadas
 * Remover música
 ## Motivação para criar o sistema
-A principal motivação para criar esse sistema foi criar um CRUD de alguma coisa utilizando o framework do Nest.js, que é um framework para backend em Node.JS, é uma ferramenta famosa muito requisitada no mercado de trabalho que segue vários padrões recomendados atualmente.
+<p>A principal motivação para criar esse sistema foi criar um CRUD de alguma coisa utilizando o framework do Nest.js, que é um framework para backend em Node.JS, é uma ferramenta famosa muito requisitada no mercado de trabalho que segue vários padrões recomendados atualmente.</p>
+O sistema tem um foco principal em backend, então a parte de frontend não foi bem trabalhada, foi feita somente para consumir devidamente o backend da aplicação
