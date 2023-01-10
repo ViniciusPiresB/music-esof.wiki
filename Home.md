@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/ViniciusPiresB/music-esof/blob/main/wiki/logo-music-system.png" />
+</p>
+
 # Sistema de armazenamento de músicas
 O sistema foi pensado para ser um local para armazenar músicas que o usuário queira, com um sistema de autenticação onde é necessário o usuário inserir um email e senha para se autenticar, também para consumir qualquer rota deve ser inserido o token de autenticação no header de cada requisição.
 ## Funcionalidades
