@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/ViniciusPiresB/music-esof/blob/main/wiki/logo-music-system.png" />
+  <img src="https://github.com/ViniciusPiresB/music-esof/blob/main/wiki/logo-music-system.png" width="200px" height="200px"/>
 </p>
 
 # Sistema de armazenamento de músicas
