@@ -1,0 +1,6 @@
+### Práticas de engenharia de software
+Com a realização desse trabalho, foi possível ver a importância da metodologia ágil na prática, pois com ela é possível gerenciar o projeto muito mais facilmente e trabalhar em grupo, determinando diferentes tarefas para diferentes pessoas. Também utilizando as práticas de desenvolvimento de software foi possível ver maior facilidade para escalar um sistema, tendo em vista que seguir um padrão de projeto a curto prazo pode parecer custoso, mas ao fim do sistema fica mais fácil desenvolver, sem quebrar outras partes do sistema.
+
+***
+### Dificuldades encontradas
+A maior dificuldade enfrentada foi de seguir rigorosamente os prazos determinados para cada sprint e as reviews, não foi possível entregar todas as sprints nos prazos determinados. Quando ao desenvolvimento do software, não foram encontradas grandes dificuldades, pois como o projeto foi de pequeno porte e foi seguido o padrão MVC, não houveram dificuldades para codificar, já que os integrantes do grupo também possuiam experiências com as tecnologias utilizadas.
