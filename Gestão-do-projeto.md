@@ -8,10 +8,11 @@ Neste projeto trabalharam Davi Muller e Vinicius Pires como um grupo, não foi d
 
 ### Análise quantitativa do projeto
 Foram criadas um total de 3 sprints para o projeto, a primeira com foco em definição do que seria feito e inicialização do projeto, como criar repositório, criar estrutura do projeto e a inicialização do framework, a segunda sprint foi pensada com foco no backend do projeto, criando a conexão com banco e criando rotas e entidades, a terceira sprint foi pensada com foco no frontend da aplicação, para consumir a parte do backend e retornar os resultados ao usuário. O kick-off do projeto foi realizado dia 29/11 entre os dois integrantes do grupo, foi uma conversa mais descontraída realizada na sala do PET na universidade federal de uberlândia no campus de monte carmelo no intervalo entre as aulas. O projeto foi realizado tranquilamente, porém faltou um pouco de comunicação entre os desenvolvedor e o cliente(professora) pois nos dias específicos a se realizar as reviews em sala os alunos estavam ausentes.
+<p align="center">
+  <img src="https://github.com/ViniciusPiresB/music-esof/blob/main/wiki/fluxo-diagrama.png"/>
+</p>
+
 ***
 
 ### Distribuição de tarefas
 As tarefas foram bem distribuídas por ser um sistema relativamente simples de ser implementado e não haver muitas funções, porém a parte de estilização do front-end não foi realizado pois não foi feito nada durante o recesso de natal e ano novo, porém todas as outras histórias planejadas foram realizadas com sucesso.
-***
-
-### Overview do backlog do projeto
